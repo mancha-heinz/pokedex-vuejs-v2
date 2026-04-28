@@ -1,0 +1,44 @@
+body {
+  overflow-x: hidden;
+}
+
+main {
+  min-height: 100vh;
+}
+
+.nav-link {
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.btn i {
+  transition: transform 0.2s;
+}
+
+.btn:hover i {
+  transform: scale(1.2);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
+[data-bs-theme="dark"] .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Ajuste sidebar desktop */
+@media (min-width: 992px) {
+  .flex-grow-1 {
+    margin-left: 250px;
+  }
+}
